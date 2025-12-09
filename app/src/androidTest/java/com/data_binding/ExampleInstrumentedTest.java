@@ -1,4 +1,4 @@
-package com.databinding;
+package com.data_binding;
 
 import android.content.Context;
 

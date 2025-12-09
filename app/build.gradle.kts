@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace = "com.databinding"
+    namespace = "com.data_binding"
     compileSdk {
         version = release(36)
     }

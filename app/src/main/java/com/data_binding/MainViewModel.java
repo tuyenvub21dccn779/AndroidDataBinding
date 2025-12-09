@@ -1,4 +1,4 @@
-package com.databinding;
+package com.data_binding;
 
 public class MainViewModel {
 
